@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900" height="400" viewBox="0 0 900 400">
+
+  <rect width="900" height="400" fill="#f5f7fb"/>
+
+  <text x="450" y="40" font-size="25"
+        text-anchor="middle" fill="#172554">
+    Secure Feedback Application - Threat Model
+  </text>
+
+  <rect x="40" y="140" width="170" height="100"
+        rx="12" fill="#dbeafe" stroke="#2563eb"/>
+
+  <text x="125" y="185" text-anchor="middle"
+        font-size="18" fill="#172554">User</text>
+
+  <text x="125" y="210" text-anchor="middle"
+        font-size="13" fill="#172554">Browser</text>
+
+  <rect x="350" y="140" width="200" height="100"
+        rx="12" fill="#dcfce7" stroke="#16a34a"/>
+
+  <text x="450" y="185" text-anchor="middle"
+        font-size="18" fill="#14532d">Flask Server</text>
+
+  <text x="450" y="210" text-anchor="middle"
+        font-size="13" fill="#14532d">Validation + CSRF</text>
+
+  <rect x="690" y="140" width="170" height="100"
+        rx="12" fill="#fef3c7" stroke="#d97706"/>
+
+  <text x="775" y="185" text-anchor="middle"
+        font-size="18" fill="#78350f">Response</text>
+
+  <text x="775" y="210" text-anchor="middle"
+        font-size="13" fill="#78350f">Secure Headers</text>
+
+  <path d="M210 190 H350" stroke="#333"
+        stroke-width="3" fill="none"/>
+
+  <path d="M550 190 H690" stroke="#333"
+        stroke-width="3" fill="none"/>
+
+  <text x="450" y="310" text-anchor="middle"
+        font-size="18" fill="#991b1b">
+    Threats: CSRF, XSS, Secret Exposure, DoS
+  </text>
+
+  <text x="450" y="345" text-anchor="middle"
+        font-size="15" fill="#334155">
+    Controls: Validation, CSRF Protection, Secure Configuration
+  </text>
+
+</svg>
