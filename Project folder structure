@@ -1,0 +1,18 @@
+Threat-Model-Secure-Configuration/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+├── .env.example
+├── .gitignore
+│
+├── templates/
+│   └── index.html
+│
+├── threat-model.md
+├── risk-assessment.md
+├── security-hardening-plan.md
+├── security-checklist.md
+│
+└── assets/
+    └── threat-model-diagram.svg
